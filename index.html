@@ -299,7 +299,6 @@
           <select id="origin" aria-label="Фильтр по источнику"><option value="all">Все блюда</option><option value="base">Исходные</option><option value="mine">Мои</option></select>
           <select id="sort" aria-label="Сортировка"><option value="name-asc">Название А–Я</option><option value="name-desc">Название Я–А</option><option value="region">По региону</option><option value="new">Сначала новые</option></select>
           <button class="chip" id="reset" type="button">Сбросить</button>
-          <button class="btn" id="add" type="button">+ Добавить блюдо</button>
         </div>
         <p class="count" id="count" aria-live="polite"></p>
         <div class="grid" id="grid"></div>
@@ -597,7 +596,6 @@
       dlg.showModal();
     }
     $('add').addEventListener('click', function () { openForm(null); });
-    $('cancel').addEventListener('click', function () { dlg.close(); });
     $('form').addEventListener('submit', function (e) {
       e.preventDefault();
       var v = {}; F.forEach(function (k) { v[k] = $('f-' + k).value.trim(); });
